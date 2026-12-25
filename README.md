@@ -2,6 +2,7 @@
   <img src="assets/logo.png" alt="AutoLabel Studio Logo" width="110" />
   <h1>AutoLabel Studio</h1>
   <p>Yapay zeka destekli nesne tespiti ve görüntü etiketleme platformu</p>
+  <p><a href="https://autolabelstudio.com/">Canlı Web Sitesini Aç</a></p>
 </div>
 
 Bu depo projenin tanıtım vitrinidir. Uygulamanın kaynak kodları, servis katmanı ve model dosyaları özel bir depoda tutulmaktadır.
